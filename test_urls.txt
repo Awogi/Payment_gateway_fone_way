@@ -1,0 +1,21 @@
+FonePay Test URLs - Try these in your browser:
+
+=== FORMAT 1 (MM/dd/yyyy) ===
+https://clientapi.fonepay.com/api/merchantRequest?PID=NBQM&MD=P&PRN=TXN12345&AMT=1000.00&CRN=NPR&DT=10%2F08%2F2025&R1=Test+Payment&R2=N%2FA&RU=https%3A%2F%2Fyourwebsite.com%2Freturn&DV=123d7262e84bedd1e8a96ec9d9d33f3f9f971d147171ac0f0e67522b50f0696f334d27925c728d7c6e427c23759f18c2bc8d196fb6ce582ca0eab1193721a88c
+
+=== FORMAT 2 (yyyy-MM-dd) ===
+https://clientapi.fonepay.com/api/merchantRequest?PID=NBQM&MD=P&PRN=TXN12345&AMT=1000.00&CRN=NPR&DT=2025-10-08&R1=Test+Payment&R2=N%2FA&RU=https%3A%2F%2Fyourwebsite.com%2Freturn&DV=3043104c05cb26eda3f4153cb0bc89603265960c2056088e34bbff59be9842d0197fede000af6d4e1d82894f91720402f9e2924325a67d8f3e62cd6e595be71c
+
+=== CONTACT FONEPAY ===
+If these URLs still return "Invalid Merchant Code", contact FonePay support:
+1. Verify merchant ID "NBQM" is activated
+2. Confirm secret key "NBQM@1234" is correct  
+3. Ask for correct API endpoint URL
+4. Request test environment credentials if different
+5. Ask for sample working URL with test data
+
+=== NEXT STEPS ===
+1. Copy one of the URLs above
+2. Paste into browser and test
+3. If still getting error, contact FonePay technical support
+4. Ask them to provide working test credentials and example URL

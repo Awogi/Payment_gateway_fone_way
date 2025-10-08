@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FonePay Payment Redirect</title>
+</head>
+<body>
+    <form id="fonepayForm" action="https://payment.fonepay.com/api/merchantRequest" method="POST">
+        <input type="hidden" name="PID" value="NBQM">
+        <input type="hidden" name="MD" value="P">
+        <input type="hidden" name="PRN" value="TXN12345">
+        <input type="hidden" name="AMT" value="1000.00">
+        <input type="hidden" name="CRN" value="NPR">
+        <input type="hidden" name="DT" value="10/08/2025">
+        <input type="hidden" name="R1" value="Test Payment">
+        <input type="hidden" name="R2" value="N/A">
+        <input type="hidden" name="RU" value="https://yourwebsite.com/return">
+        <input type="hidden" name="DV" value="123d7262e84bedd1e8a96ec9d9d33f3f9f971d147171ac0f0e67522b50f0696f334d27925c728d7c6e427c23759f18c2bc8d196fb6ce582ca0eab1193721a88c">
+        <p>Redirecting to FonePay...</p>
+        <button type="submit">Click here if not redirected automatically</button>
+    </form>
+    <script>
+        document.getElementById('fonepayForm').submit();
+    </script>
+</body>
+</html>
